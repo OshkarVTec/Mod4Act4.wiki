@@ -62,8 +62,9 @@ La función analize abre de nuevo el documento y busca las vocales y consonantes
         f.close()
         self.update(vowels, consonants)
 ```
-```py 
+ 
 Una vez que se lee todo el archivo, se actualizan las casillas en la ventana con los valores correspondientes en la función update.
+```py
     def update(self, vowels, consonants):
         self.textBrowser.setText(str(vowels))
         self.textBrowser_2.setText(str(consonants))
