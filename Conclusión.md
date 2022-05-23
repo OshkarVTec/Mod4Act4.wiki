@@ -1,0 +1,1 @@
+El programa funcionó correctamente como se esperaba. El archivo generado tiene las características esperadas. Este proyecto es útil para probar la utilidad de edición y lectura de archivos con Python, además de funcionar como práctica para el uso de interfaces gráficas.
